@@ -1,86 +1,100 @@
 [
  {
-  "fighter1": "Shoaib Yousaf",
-  "fighter2": "John Mitchell",
+  "fighter1": "Enrique Hecher Sosa",
+  "fighter2": "Abdul Hussein",
+  "close1": 2.7,
+  "close2": 1.47,
+  "source": "au_median(7 books)"
+ },
+ {
+  "fighter1": "Akbar Abdullaev",
+  "fighter2": "Mairon Santos",
+  "close1": 1.3,
+  "close2": 3.55,
+  "source": "sportsbet"
+ },
+ {
+  "fighter1": "Jafel Filho",
+  "fighter2": "Bruno Silva",
+  "close1": 1.72,
+  "close2": 2.12,
+  "source": "au_median(8 books)"
+ },
+ {
+  "fighter1": "Elves Brenner",
+  "fighter2": "Mateusz Rebecki",
+  "close1": 2.15,
+  "close2": 1.7,
+  "source": "au_median(8 books)"
+ },
+ {
+  "fighter1": "Gabriel Santos",
+  "fighter2": "Luke Riley",
   "close1": 2.1,
-  "close2": 1.72,
-  "source": "au_median(7 books)"
+  "close2": 1.74,
+  "source": "sportsbet"
  },
  {
-  "fighter1": "Alik Lorenz",
-  "fighter2": "Diyar Nurgozhay",
-  "close1": 3.1,
-  "close2": 1.38,
-  "source": "au_median(7 books)"
+  "fighter1": "Ion Cutelaba",
+  "fighter2": "Magomed Tuchalov",
+  "close1": 2.48,
+  "close2": 1.54,
+  "source": "sportsbet"
  },
  {
-  "fighter1": "Dom Mar Fan",
-  "fighter2": "Nikolas Motta",
+  "fighter1": "Islam Dulatov",
+  "fighter2": "Levan Chokheli",
   "close1": 1.6,
-  "close2": 2.35,
+  "close2": 2.36,
+  "source": "sportsbet"
+ },
+ {
+  "fighter1": "Ivan Gnizditskiy",
+  "fighter2": "Uran Satybaldiev",
+  "close1": 2.25,
+  "close2": 1.65,
+  "source": "sportsbet"
+ },
+ {
+  "fighter1": "Jun Yong Park",
+  "fighter2": "Marco Tulio Silva",
+  "close1": 2.6,
+  "close2": 1.5,
   "source": "au_median(7 books)"
  },
  {
-  "fighter1": "Jake Matthews",
-  "fighter2": "Tahir Abdullayev",
-  "close1": 1.4,
-  "close2": 3.0,
+  "fighter1": "Matthieu Duclos",
+  "fighter2": "Modestino Rodrigues",
+  "close1": 1.8,
+  "close2": 2.02,
+  "source": "au_median(5 books)"
+ },
+ {
+  "fighter1": "Mehemmedeli Osmanli",
+  "fighter2": "Pavel Andrusca",
+  "close1": 2.1,
+  "close2": 1.73,
   "source": "au_median(7 books)"
  },
  {
-  "fighter1": "Amir Albazi",
-  "fighter2": "Alessandro Costa",
-  "close1": 1.91,
-  "close2": 1.91,
-  "source": "au_median(7 books)"
+  "fighter1": "Anvarbek Daniyalbekov",
+  "fighter2": "Robert Bryczek",
+  "close1": 1.34,
+  "close2": 3.25,
+  "source": "au_median(8 books)"
  },
  {
-  "fighter1": "Shamil Gaziev",
-  "fighter2": "Tallison Teixeira",
-  "close1": 1.5,
-  "close2": 2.6,
-  "source": "au_median(7 books)"
+  "fighter1": "Ian Garry",
+  "fighter2": "Yaroslav Amosov",
+  "close1": 1.63,
+  "close2": 2.28,
+  "source": "sportsbet"
  },
  {
-  "fighter1": "Santiago Luna",
-  "fighter2": "Aleksandre Topuria",
-  "close1": 3.3,
-  "close2": 1.34,
-  "source": "au_median(7 books)"
- },
- {
-  "fighter1": "Jared Cannonier",
-  "fighter2": "Ikram Aliskerov",
-  "close1": 3.35,
-  "close2": 1.33,
-  "source": "au_median(7 books)"
- },
- {
-  "fighter1": "Kyoji Horiguchi",
-  "fighter2": "Asu Almabaev",
-  "close1": 1.49,
-  "close2": 2.6,
-  "source": "au_median(7 books)"
- },
- {
-  "fighter1": "Daniel Hooker",
-  "fighter2": "Brian Ortega",
-  "close1": 1.47,
-  "close2": 2.65,
-  "source": "au_median(7 books)"
- },
- {
-  "fighter1": "Aljamain Sterling",
-  "fighter2": "Kevin Vallejos",
-  "close1": 2.05,
-  "close2": 1.77,
-  "source": "au_median(7 books)"
- },
- {
-  "fighter1": "Jiri Prochazka",
-  "fighter2": "Navajo Stirling",
-  "close1": 2.5,
-  "close2": 1.56,
+  "fighter1": "Israel Adesanya",
+  "fighter2": "Roman Kopylov",
+  "close1": 1.57,
+  "close2": 2.4,
   "source": "au_median(7 books)"
  }
 ]
