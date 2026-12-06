@@ -62,3 +62,7 @@
 | 2026-11-21 | UFC Fight Night: Prochazka vs. Stirling | C | $0 | $0.00 | +0.00 | 0/0/0 | +0.00 | - |
 | 2026-11-21 | UFC Fight Night: Prochazka vs. Stirling | E | $0 | $0.00 | +0.00 | 0/0/0 | +0.00 | - |
 | 2026-11-21 | UFC Fight Night: Prochazka vs. Stirling | F | $0 | $0.00 | +0.00 | 0/0/0 | +0.00 | - |
+| 2026-12-05 | UFC Fight Night: Adesanya vs. Kopylov | A | $50 | $79.00 | +29.00 | 1/1/0 | +0.58 | -3.1% |
+| 2026-12-05 | UFC Fight Night: Adesanya vs. Kopylov | C | $0 | $0.00 | +0.00 | 0/0/0 | +0.00 | - |
+| 2026-12-05 | UFC Fight Night: Adesanya vs. Kopylov | E | $50 | $79.00 | +29.00 | 1/1/0 | +0.58 | -3.1% |
+| 2026-12-05 | UFC Fight Night: Adesanya vs. Kopylov | F | $50 | $79.00 | +29.00 | 1/1/0 | +0.58 | -3.1% |
